@@ -4,6 +4,9 @@ from app.api.resume import router as resume_router
 from app.database.connection import engine, Base
 from app.models.resume_db import Resume
 from app.models.job import Job
+
+from app.api.auth import router as auth_router
+
     
 Base.metadata.create_all(bind=engine) 
 
@@ -14,6 +17,7 @@ app = FastAPI(
 )
 
 app.include_router(resume_router)
+app.include_router(auth_router)
 
 @app.get("/")
 def home():

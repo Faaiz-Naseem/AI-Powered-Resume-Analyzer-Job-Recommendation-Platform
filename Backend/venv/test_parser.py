@@ -1,5 +1,5 @@
 
-from app.services.resume_parser import extract_text_from_pdf
+from services.resume_parser import extract_text_from_pdf
 
 # Replace this with the location of your own PDF resume
 pdf_path = "C:/Users/Admin/Desktop/ReactJS/Backend/souban CV for intern.pdf"
